@@ -8,7 +8,7 @@
 
 > Self-hosted URL shortener with REST API, rich statistics and QR code generation.
 
-- **Source Repository:** [github.com/shlinkio/shlink](https://github.com/shlinkio/shlink)
+- **Source Repository:** [github.com/getshlink/shlink](https://github.com/getshlink/shlink)
 - **Container Image:** `shlinkio/shlink`
 
 ---

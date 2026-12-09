@@ -334,7 +334,7 @@
                 "deprecation_note": "No releases for 597 days (stale/unmaintained).",
                 "github_repo": "actualbudget/actual-server",
                 "is_deprecated": true,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "25.2.1",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/actualbudget/actual-server/releases.atom"
@@ -346,7 +346,7 @@
                 "pi-hole"
             ],
             "depends_on": [],
-            "description": "AdGuard Home is a free and open-source network-wide software for blocking ads and tracking. It operates as a DNS server that re-routes tracking domains to a \u201cblack hole\u201d, thus preventing your devices from connecting to those servers. It provides a web UI for configuration and monitoring. AdGuard Home is capable of running without root privileges, but for persistent volume access, the container is set to run as root (user: 0:0).",
+            "description": "AdGuard Home is a free and open-source network-wide software for blocking ads and tracking. It operates as a DNS server that re-routes tracking domains to a “black hole”, thus preventing your devices from connecting to those servers. It provides a web UI for configuration and monitoring. AdGuard Home is capable of running without root privileges, but for persistent volume access, the container is set to run as root (user: 0:0).",
             "docker_service_name": "adguardhome",
             "first_run_info": {
                 "auth_type": "wizard",
@@ -400,7 +400,7 @@
                 "deprecation_note": null,
                 "github_repo": "AdguardTeam/AdGuardHome",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "1.0.2",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/AdguardTeam/AdGuardHome/releases.atom"
@@ -527,7 +527,7 @@
             "upstream": {
                 "github_repo": "caronc/apprise-api",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "2.4.0",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/caronc/apprise-api/releases.atom"
@@ -536,6 +536,7 @@
         "arcane": {
             "component_version": "latest",
             "conflicts_with": [],
+            "default": true,
             "depends_on": [],
             "description": "Modern, open-source (BSD-3-Clause) self-hosted Docker management UI built with Go and SvelteKit. Manage containers, images, volumes, networks, Compose projects, scheduled updates, and remote agent environments.",
             "docker_service_name": "arcane",
@@ -555,7 +556,7 @@
             "intent_questions": [],
             "last_tested": "2026-12-08T12:34:58.181186+00:00",
             "last_tested_version": "v3.2.1",
-            "last_updated": "2026-12-08T12:34:58.181190+00:00",
+            "last_updated": "2026-12-08T20:22:06.169013+00:00",
             "name": "Arcane",
             "package_id": null,
             "podman_mode": "rootful",
@@ -609,7 +610,7 @@
                 "deprecation_note": null,
                 "github_repo": "getarcaneapp/arcane",
                 "is_deprecated": false,
-                "last_upstream_check": null,
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "3.2.1",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/getarcaneapp/arcane/releases.atom"
@@ -671,7 +672,7 @@
                 "deprecation_note": null,
                 "github_repo": "advplyr/audiobookshelf",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "2.38.0",
                 "registry_type": "ghcr",
                 "rss_feed": "https://github.com/advplyr/audiobookshelf/releases.atom"
@@ -771,7 +772,7 @@
                 "deprecation_note": null,
                 "github_repo": "henrygd/beszel",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "0.21.2",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/henrygd/beszel/releases.atom"
@@ -903,7 +904,7 @@
                 "deprecation_note": null,
                 "github_repo": "caddyserver/caddy",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "2.11.9",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/caddyserver/caddy/releases.atom"
@@ -969,7 +970,7 @@
             "upstream": {
                 "github_repo": "janeczku/calibre-web",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "0.6.27",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/janeczku/calibre-web/releases.atom"
@@ -1019,7 +1020,7 @@
                 "deprecation_note": null,
                 "github_repo": "dgtlmoon/changedetection.io",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "0.71.1",
                 "registry_type": "ghcr",
                 "rss_feed": "https://github.com/dgtlmoon/changedetection.io/releases.atom"
@@ -1132,7 +1133,7 @@
                 "deprecation_note": null,
                 "github_repo": "Cisco-Talos/clamav",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "1.5.5",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/Cisco-Talos/clamav/releases.atom"
@@ -1189,7 +1190,7 @@
             "upstream": {
                 "github_repo": "famedly/conduit",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "0.10.17",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://gitlab.com/famedly/conduit/-/releases.atom"
@@ -1238,7 +1239,7 @@
             "upstream": {
                 "github_repo": "gchq/CyberChef",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "11.7.0",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/gchq/CyberChef/releases.atom"
@@ -1302,7 +1303,7 @@
                 "deprecation_note": null,
                 "github_repo": "mauricenino/dashdot",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "6.3.4",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/mauricenino/dashdot/releases.atom"
@@ -1365,7 +1366,7 @@
             "upstream": {
                 "github_repo": "crazy-max/diun",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "4.34.0",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/crazy-max/diun/releases.atom"
@@ -1428,7 +1429,7 @@
             "upstream": {
                 "github_repo": "jitsi/docker-jitsi-meet",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "stable-11509-2",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/jitsi/docker-jitsi-meet/releases.atom"
@@ -1498,7 +1499,7 @@
                 "deprecation_note": null,
                 "github_repo": "ChrispyBacon-dev/DockFlare",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "3.1.6",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/ChrispyBacon-dev/DockFlare/releases.atom"
@@ -1549,7 +1550,7 @@
                 "deprecation_note": "No releases for 545 days (stale/unmaintained).",
                 "github_repo": "louislam/dockge",
                 "is_deprecated": true,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "1.5.0",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/louislam/dockge/releases.atom"
@@ -1631,7 +1632,7 @@
                 "deprecation_note": null,
                 "github_repo": "Finsys/dockhand",
                 "is_deprecated": false,
-                "last_upstream_check": null,
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "1.0.60",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/Finsys/dockhand/releases.atom"
@@ -1696,7 +1697,7 @@
                 "deprecation_note": null,
                 "github_repo": "docmost/docmost",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "0.98.1",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/docmost/docmost/releases.atom"
@@ -1760,7 +1761,7 @@
                 "deprecation_note": null,
                 "github_repo": "amir20/dozzle",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "11.6.1",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/amir20/dozzle/releases.atom"
@@ -1786,9 +1787,9 @@
             "has_ui": true,
             "image_name": "jgraph/drawio",
             "is_agent": false,
-            "last_tested": "2026-12-07T06:19:14.756704+00:00",
-            "last_tested_version": "32.8.2",
-            "last_updated": "2026-12-07T06:19:10.017256+00:00",
+            "last_tested": "2026-12-09T06:17:44.028430+00:00",
+            "last_tested_version": "32.8.3",
+            "last_updated": "2026-12-09T06:17:39.358486+00:00",
             "name": "Draw.io",
             "port": 8082,
             "release_track": {
@@ -1802,7 +1803,7 @@
                 "entered_staging_at": null,
                 "grace_days": 14,
                 "status": "idle",
-                "test_result": "Passed Proxmox LXC DOCKER test (32.8.2)"
+                "test_result": "Passed Proxmox LXC DOCKER test (32.8.3)"
             },
             "test_status": "tested",
             "ui_port_variable": "DRAWIO_WEB_PORT",
@@ -1810,8 +1811,8 @@
                 "deprecation_note": null,
                 "github_repo": "jgraph/drawio",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
-                "latest_upstream_version": "32.8.2",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
+                "latest_upstream_version": "32.8.3",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/jgraph/drawio/releases.atom"
             }
@@ -1874,7 +1875,7 @@
             "upstream": {
                 "github_repo": "duplicati/duplicati",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "2.4.1.2",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/duplicati/duplicati/releases.atom"
@@ -1963,7 +1964,7 @@
                 "deprecation_note": null,
                 "github_repo": "esphome/esphome",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "2026.11.2",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/esphome/esphome/releases.atom"
@@ -2027,7 +2028,7 @@
             "upstream": {
                 "github_repo": "ether/etherpad",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "3.3.24",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/ether/etherpad/releases.atom"
@@ -2091,7 +2092,7 @@
             "upstream": {
                 "github_repo": "evcc-io/evcc",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "0.320.0",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/evcc-io/evcc/releases.atom"
@@ -2141,7 +2142,7 @@
                 "deprecation_note": null,
                 "github_repo": "excalidraw/excalidraw",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "0.18.1",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/excalidraw/excalidraw/releases.atom"
@@ -2200,7 +2201,7 @@
                 "deprecation_note": null,
                 "github_repo": "filebrowser/filebrowser",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "2.63.23",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/filebrowser/filebrowser/releases.atom"
@@ -2313,7 +2314,7 @@
                 "deprecation_note": null,
                 "github_repo": "dullage/flatnotes",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "5.5.5",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/dullage/flatnotes/releases.atom"
@@ -2363,7 +2364,7 @@
                 "deprecation_note": "No releases for 831 days (stale/unmaintained).",
                 "github_repo": "mattermost-community/focalboard",
                 "is_deprecated": true,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "8.0.0",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/mattermost-community/focalboard/releases.atom"
@@ -2484,7 +2485,7 @@
                 "deprecation_note": null,
                 "github_repo": "freshrss/freshrss",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "1.31.0",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/freshrss/freshrss/releases.atom"
@@ -2549,7 +2550,7 @@
                 "deprecation_note": null,
                 "github_repo": "blakeblackshear/frigate",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "0.18.4",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/blakeblackshear/frigate/releases.atom"
@@ -2637,7 +2638,7 @@
             "upstream": {
                 "github_repo": "go-gitea/gitea",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "28.4.0",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/go-gitea/gitea/releases.atom"
@@ -2766,7 +2767,7 @@
                 "deprecation_note": null,
                 "github_repo": "glanceapp/glance",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "0.8.8",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/glanceapp/glance/releases.atom"
@@ -2822,7 +2823,7 @@
                 "deprecation_note": null,
                 "github_repo": "passteque/gluetun",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "3.41.3",
                 "registry_type": "ghcr",
                 "rss_feed": "https://github.com/passteque/gluetun/releases.atom"
@@ -2872,7 +2873,7 @@
                 "deprecation_note": null,
                 "github_repo": "gotify/server",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "3.2.0",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/gotify/server/releases.atom"
@@ -2902,9 +2903,9 @@
             "has_traefik_support": true,
             "has_ui": true,
             "image_name": "grafana/grafana-oss",
-            "last_tested": "2026-11-25T06:16:25.179085+00:00",
-            "last_tested_version": "13.3.2",
-            "last_updated": "2026-11-11T06:18:34.689136+00:00",
+            "last_tested": "2026-12-09T06:19:21.049676+00:00",
+            "last_tested_version": "13.4.0",
+            "last_updated": "2026-12-09T06:19:16.479779+00:00",
             "name": "Grafana Stack",
             "package_id": "observability-analytics",
             "project_url": "https://grafana.com/",
@@ -2924,7 +2925,7 @@
                 "entered_staging_at": null,
                 "grace_days": 14,
                 "status": "idle",
-                "test_result": "Passed Proxmox LXC DOCKER test (13.3.1)"
+                "test_result": "Passed Proxmox LXC DOCKER test (13.4.0)"
             },
             "tags": [
                 "monitoring",
@@ -2939,8 +2940,8 @@
                 "deprecation_note": null,
                 "github_repo": "grafana/grafana",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
-                "latest_upstream_version": "0.13.2",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
+                "latest_upstream_version": "13.4.0",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/grafana/grafana/releases.atom"
             },
@@ -3121,7 +3122,7 @@
             "upstream": {
                 "github_repo": "juanfont/headscale",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "0.29.8",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/juanfont/headscale/releases.atom"
@@ -3180,7 +3181,7 @@
                 "deprecation_note": null,
                 "github_repo": "linuxserver/docker-heimdall",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "2.8.5-ls376",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/linuxserver/docker-heimdall/releases.atom"
@@ -3208,7 +3209,7 @@
             "intent_questions": [],
             "last_tested": "2026-09-14T10:46:09.798700+00:00",
             "last_tested_version": "0.16.1",
-            "last_updated": "2026-09-14T10:46:09.798714+00:00",
+            "last_updated": "2026-12-08T17:32:05.935567+00:00",
             "name": "Homarr",
             "package_id": null,
             "podman_mode": "rootful",
@@ -3237,12 +3238,12 @@
             ],
             "test_status": "tested",
             "traefik_internal_port": null,
-            "ui_port_variable": "HOMARR_PORT",
+            "ui_port_variable": "HOMARR_WEB_PORT",
             "upstream": {
                 "deprecation_note": null,
                 "github_repo": "ajnart/homarr",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "0.16.1",
                 "registry_type": "ghcr",
                 "rss_feed": "https://github.com/ajnart/homarr/releases.atom"
@@ -3314,7 +3315,7 @@
                 "deprecation_note": null,
                 "github_repo": "home-assistant/core",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "2026.12.1",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/home-assistant/core/releases.atom"
@@ -3378,7 +3379,7 @@
                 "deprecation_note": null,
                 "github_repo": "homebridge/homebridge",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "2.5.1",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/homebridge/homebridge/releases.atom"
@@ -3435,7 +3436,7 @@
                 "deprecation_note": null,
                 "github_repo": "gethomepage/homepage",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "2.9.1",
                 "registry_type": "ghcr",
                 "rss_feed": "https://github.com/gethomepage/homepage/releases.atom"
@@ -3494,7 +3495,7 @@
                 "deprecation_note": null,
                 "github_repo": "homer-dashboard/homer",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "26.12.1",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/homer-dashboard/homer/releases.atom"
@@ -3560,7 +3561,7 @@
                 "deprecation_note": null,
                 "github_repo": "immich-app/immich",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "3.4.2",
                 "registry_type": "ghcr",
                 "rss_feed": "https://github.com/immich-app/immich/releases.atom"
@@ -3633,7 +3634,7 @@
                 "deprecation_note": null,
                 "github_repo": "damongolding/immich-kiosk",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "0.48.1",
                 "registry_type": "ghcr",
                 "rss_feed": "https://github.com/damongolding/immich-kiosk/releases.atom"
@@ -3700,7 +3701,7 @@
                 "deprecation_note": "No releases for 704 days (stale/unmaintained).",
                 "github_repo": "corentinth/it-tools",
                 "is_deprecated": true,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "2024.10.22-7ca5933",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/corentinth/it-tools/releases.atom"
@@ -3759,7 +3760,7 @@
                 "deprecation_note": null,
                 "github_repo": "jellyfin/jellyfin",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "12.4",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/jellyfin/jellyfin/releases.atom"
@@ -3809,7 +3810,7 @@
                 "deprecation_note": null,
                 "github_repo": "seerr-team/seerr",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "3.5.2",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/seerr-team/seerr/releases.atom"
@@ -3880,7 +3881,7 @@
                 "deprecation_note": null,
                 "github_repo": "karakeep-app/karakeep",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "0.36.0",
                 "registry_type": "ghcr",
                 "rss_feed": "https://github.com/karakeep-app/karakeep/releases.atom"
@@ -3949,7 +3950,7 @@
                 "deprecation_note": null,
                 "github_repo": "kareadita/kavita",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "0.9.1.4",
                 "registry_type": "ghcr",
                 "rss_feed": "https://github.com/kareadita/kavita/releases.atom"
@@ -4014,7 +4015,7 @@
                 "deprecation_note": null,
                 "github_repo": "gotson/komga",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "1.30.3",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/gotson/komga/releases.atom"
@@ -4086,7 +4087,7 @@
                 "deprecation_note": null,
                 "github_repo": "LibreChat-AI/LibreChat",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "3.2.3",
                 "registry_type": "ghcr",
                 "rss_feed": "https://github.com/LibreChat-AI/LibreChat/releases.atom"
@@ -4199,7 +4200,7 @@
             "upstream": {
                 "github_repo": "sissbruecker/linkding",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "1.47.0",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/sissbruecker/linkding/releases.atom"
@@ -4261,8 +4262,8 @@
                 "deprecation_note": null,
                 "github_repo": "BerriAI/litellm",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
-                "latest_upstream_version": "1.112.3",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
+                "latest_upstream_version": "1.113.0",
                 "registry_type": "ghcr",
                 "rss_feed": "https://github.com/BerriAI/litellm/releases.atom"
             }
@@ -4379,7 +4380,7 @@
                 "deprecation_note": null,
                 "github_repo": "mealie-recipes/mealie",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "3.32.0",
                 "registry_type": "ghcr",
                 "rss_feed": "https://github.com/mealie-recipes/mealie/releases.atom"
@@ -4428,7 +4429,7 @@
             "upstream": {
                 "github_repo": "usememos/memos",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "26.11.3",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/usememos/memos/releases.atom"
@@ -4493,8 +4494,8 @@
                 "deprecation_note": null,
                 "github_repo": "alexta69/metube",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
-                "latest_upstream_version": "2026.12.07",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
+                "latest_upstream_version": "2026.12.08",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/alexta69/metube/releases.atom"
             }
@@ -4557,7 +4558,7 @@
                 "deprecation_note": null,
                 "github_repo": "szabodanika/microbin",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "2.1.4",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/szabodanika/microbin/releases.atom"
@@ -4621,7 +4622,7 @@
                 "deprecation_note": null,
                 "github_repo": "miniflux/v2",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "2.3.6",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/miniflux/v2/releases.atom"
@@ -4762,9 +4763,9 @@
             "has_configuration": true,
             "has_ui": true,
             "image_name": "n8nio/n8n",
-            "last_tested": "2026-11-25T06:16:26.219674+00:00",
-            "last_tested_version": "3.4.0",
-            "last_updated": "2026-11-18T06:23:54.606667+00:00",
+            "last_tested": "2026-12-09T06:21:40.577566+00:00",
+            "last_tested_version": "3.6.0",
+            "last_updated": "2026-12-09T06:21:33.970720+00:00",
             "name": "n8n",
             "project_url": "https://n8n.io/",
             "protocol": "http",
@@ -4778,7 +4779,7 @@
                 "entered_staging_at": null,
                 "grace_days": 14,
                 "status": "idle",
-                "test_result": "Passed Proxmox LXC DOCKER test (3.3.0)"
+                "test_result": "Passed Proxmox LXC DOCKER test (3.6.0)"
             },
             "test_status": "tested",
             "ui_port_variable": "N8N_WEB_PORT",
@@ -4786,8 +4787,8 @@
                 "deprecation_note": null,
                 "github_repo": "n8n-io/n8n",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
-                "latest_upstream_version": "2",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
+                "latest_upstream_version": "3.6.0",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/n8n-io/n8n/releases.atom"
             }
@@ -4853,7 +4854,7 @@
                 "deprecation_note": null,
                 "github_repo": "navidrome/navidrome",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "0.65.0",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/navidrome/navidrome/releases.atom"
@@ -4903,7 +4904,7 @@
                 "deprecation_note": null,
                 "github_repo": "netdata/netdata",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "2.13.0",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/netdata/netdata/releases.atom"
@@ -5004,7 +5005,7 @@
                 "deprecation_note": null,
                 "github_repo": "nextcloud/server",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "35.0.4",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/nextcloud/server/releases.atom"
@@ -5227,7 +5228,7 @@
                 "deprecation_note": null,
                 "github_repo": "NginxProxyManager/nginx-proxy-manager",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "2.17.1",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/NginxProxyManager/nginx-proxy-manager/releases.atom"
@@ -5277,7 +5278,7 @@
                 "deprecation_note": null,
                 "github_repo": "nocodb/nocodb",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "2026.11.0",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/nocodb/nocodb/releases.atom"
@@ -5326,7 +5327,7 @@
             "upstream": {
                 "github_repo": "node-red/node-red",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "5.0.10",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/node-red/node-red/releases.atom"
@@ -5455,8 +5456,8 @@
                 "deprecation_note": null,
                 "github_repo": "binwiederhier/ntfy",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
-                "latest_upstream_version": "2.38.3",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
+                "latest_upstream_version": "2.38.4",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/binwiederhier/ntfy/releases.atom"
             }
@@ -5477,9 +5478,9 @@
             "has_configuration": false,
             "has_traefik_support": false,
             "has_ui": true,
-            "last_tested": "2026-11-27T08:14:54.174001+00:00",
-            "last_tested_version": "2.0.2",
-            "last_updated": "2026-11-27T08:14:49.523108+00:00",
+            "last_tested": "2026-12-09T06:23:20.084043+00:00",
+            "last_tested_version": "2.0.3",
+            "last_updated": "2026-12-09T06:23:15.456196+00:00",
             "name": "OctoPrint",
             "package_id": null,
             "project_url": "https://octoprint.org/",
@@ -5498,7 +5499,7 @@
                 "entered_staging_at": null,
                 "grace_days": 14,
                 "status": "idle",
-                "test_result": "Passed Proxmox LXC DOCKER test (2.0.2)"
+                "test_result": "Passed Proxmox LXC DOCKER test (2.0.3)"
             },
             "tags": [
                 "self-hosted"
@@ -5510,8 +5511,8 @@
                 "deprecation_note": null,
                 "github_repo": "OctoPrint/OctoPrint",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
-                "latest_upstream_version": "2.0.2",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
+                "latest_upstream_version": "2.0.3",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/OctoPrint/OctoPrint/releases.atom"
             }
@@ -5578,7 +5579,7 @@
                 "deprecation_note": null,
                 "github_repo": "ollama/ollama",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "0.40.21",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/ollama/ollama/releases.atom"
@@ -5657,7 +5658,7 @@
                 "deprecation_note": null,
                 "github_repo": "open-webui/open-webui",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "0.14.0",
                 "registry_type": "ghcr",
                 "rss_feed": "https://github.com/open-webui/open-webui/releases.atom"
@@ -5852,7 +5853,7 @@
                 "deprecation_note": null,
                 "github_repo": "paperless-ngx/paperless-ngx",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "3.5.1",
                 "registry_type": "ghcr",
                 "rss_feed": "https://github.com/paperless-ngx/paperless-ngx/releases.atom"
@@ -5936,7 +5937,7 @@
                 "deprecation_note": null,
                 "github_repo": "particify/arsnova-server",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "3.14.20261123-2",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/particify/arsnova-server/releases.atom"
@@ -6115,7 +6116,7 @@
                 "deprecation_note": null,
                 "github_repo": "pi-hole/docker-pi-hole",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "2026.11.0",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/pi-hole/docker-pi-hole/releases.atom"
@@ -6313,7 +6314,7 @@
         "portainer": {
             "component_version": "lts",
             "conflicts_with": [],
-            "default": true,
+            "default": false,
             "depends_on": [],
             "description": "A powerful, user-friendly management UI that simplifies configuring, monitoring, and deploying Docker containers, stacks, and persistent volumes.",
             "first_run_info": {
@@ -6332,7 +6333,7 @@
             "intent_questions": [],
             "last_tested": "2026-10-08T06:28:51.805715+00:00",
             "last_tested_version": "lts",
-            "last_updated": "2026-10-08T06:28:51.805730+00:00",
+            "last_updated": "2026-12-08T20:22:06.164729+00:00",
             "name": "Portainer",
             "package_id": null,
             "podman_mode": "rootful",
@@ -6367,7 +6368,7 @@
                 "deprecation_note": null,
                 "github_repo": "portainer/portainer",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "2.45.4",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/portainer/portainer/releases.atom"
@@ -6430,7 +6431,7 @@
             "upstream": {
                 "github_repo": "PrivateBin/docker-nginx-fpm-alpine",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "2.1.1-alpine3.25",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/PrivateBin/docker-nginx-fpm-alpine/releases.atom"
@@ -6493,7 +6494,7 @@
             "upstream": {
                 "github_repo": "prometheus/prometheus",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "3.13.6",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/prometheus/prometheus/releases.atom"
@@ -6629,7 +6630,7 @@
                 "deprecation_note": null,
                 "github_repo": "Prowlarr/Prowlarr",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "3.1.0.5799",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/Prowlarr/Prowlarr/releases.atom"
@@ -6688,7 +6689,7 @@
                 "deprecation_note": null,
                 "github_repo": "linuxserver/docker-qbittorrent",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "5.3.1",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/linuxserver/docker-qbittorrent/releases.atom"
@@ -6752,7 +6753,7 @@
                 "deprecation_note": null,
                 "github_repo": "Radarr/Radarr",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "7.0.3.10918",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/Radarr/Radarr/releases.atom"
@@ -6802,8 +6803,8 @@
                 "deprecation_note": null,
                 "github_repo": "rommapp/romm",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
-                "latest_upstream_version": "5.5.1",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
+                "latest_upstream_version": "5.5.2",
                 "registry_type": "ghcr",
                 "rss_feed": "https://github.com/rommapp/romm/releases.atom"
             }
@@ -6867,7 +6868,7 @@
                 "deprecation_note": null,
                 "github_repo": "rustdesk/rustdesk-server",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "1.1.16",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/rustdesk/rustdesk-server/releases.atom"
@@ -6936,7 +6937,7 @@
                 "deprecation_note": null,
                 "github_repo": "rybbit-io/rybbit",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "2.9.3",
                 "registry_type": "ghcr",
                 "rss_feed": "https://github.com/rybbit-io/rybbit/releases.atom"
@@ -6995,7 +6996,7 @@
                 "deprecation_note": null,
                 "github_repo": "sabnzbd/sabnzbd",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "5.2.0",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/sabnzbd/sabnzbd/releases.atom"
@@ -7060,7 +7061,7 @@
                 "deprecation_note": null,
                 "github_repo": "AnalogJ/scrutiny",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "0.10.0",
                 "registry_type": "ghcr",
                 "rss_feed": "https://github.com/AnalogJ/scrutiny/releases.atom"
@@ -7119,7 +7120,7 @@
                 "deprecation_note": null,
                 "github_repo": "koush/scrypted",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "0.150.0",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/koush/scrypted/releases.atom"
@@ -7255,7 +7256,7 @@
                 "deprecation_note": null,
                 "github_repo": "semaphoreui/semaphore",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "2.20.24",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/semaphoreui/semaphore/releases.atom"
@@ -7280,9 +7281,9 @@
             "has_ui": true,
             "image_name": "drakkan/sftpgo",
             "intent_questions": [],
-            "last_tested": "2026-10-05T17:44:20.057415+00:00",
-            "last_tested_version": "v2.7.6",
-            "last_updated": "2026-10-05T17:44:20.057441+00:00",
+            "last_tested": "2026-12-09T06:24:46.459748+00:00",
+            "last_tested_version": "2.8.0",
+            "last_updated": "2026-12-09T06:24:41.831408+00:00",
             "name": "SFTPGo",
             "package_id": null,
             "podman_mode": "rootful",
@@ -7304,7 +7305,7 @@
                 "entered_staging_at": null,
                 "grace_days": 14,
                 "status": "idle",
-                "test_result": "Passed Proxmox LXC DOCKER test (v2.7.6)"
+                "test_result": "Passed Proxmox LXC DOCKER test (2.8.0)"
             },
             "tags": [
                 "sftp",
@@ -7320,8 +7321,8 @@
                 "deprecation_note": null,
                 "github_repo": "drakkan/sftpgo",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
-                "latest_upstream_version": "2.7.6",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
+                "latest_upstream_version": "2.8.0",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/drakkan/sftpgo/releases.atom"
             }
@@ -7368,12 +7369,12 @@
             "ui_port_variable": "SHLINK_WEB_PORT",
             "upstream": {
                 "deprecation_note": null,
-                "github_repo": "shlinkio/shlink",
+                "github_repo": "getshlink/shlink",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "5.1.9",
                 "registry_type": "dockerhub",
-                "rss_feed": "https://github.com/shlinkio/shlink/releases.atom"
+                "rss_feed": "https://github.com/getshlink/shlink/releases.atom"
             }
         },
         "silverbullet": {
@@ -7434,7 +7435,7 @@
             "upstream": {
                 "github_repo": "silverbulletmd/silverbullet",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "3.0.1",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/silverbulletmd/silverbullet/releases.atom"
@@ -7515,7 +7516,7 @@
                 "deprecation_note": null,
                 "github_repo": "snapotter-hq/SnapOtter",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "2.4.0",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/snapotter-hq/SnapOtter/releases.atom"
@@ -7574,7 +7575,7 @@
                 "deprecation_note": null,
                 "github_repo": "Sonarr/Sonarr",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "5.0.0.3119",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/Sonarr/Sonarr/releases.atom"
@@ -7644,7 +7645,7 @@
                 "deprecation_note": "No releases for 397 days (stale/unmaintained).",
                 "github_repo": "speaches-ai/speaches",
                 "is_deprecated": true,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "0.8.3",
                 "registry_type": "ghcr",
                 "rss_feed": "https://github.com/speaches-ai/speaches/releases.atom"
@@ -7756,7 +7757,7 @@
                 "deprecation_note": null,
                 "github_repo": "Stirling-Tools/Stirling-PDF",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "3.5.0",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/Stirling-Tools/Stirling-PDF/releases.atom"
@@ -7782,9 +7783,9 @@
             "has_ui": true,
             "image_name": "syncthing/syncthing",
             "is_agent": false,
-            "last_tested": "2026-10-22T05:42:50.412083+00:00",
-            "last_tested_version": "2.1.7",
-            "last_updated": "2026-10-22T05:42:46.127883+00:00",
+            "last_tested": "2026-12-09T06:26:11.059293+00:00",
+            "last_tested_version": "2.2.0",
+            "last_updated": "2026-12-09T06:26:06.463550+00:00",
             "name": "Syncthing",
             "port": 8384,
             "release_track": {
@@ -7798,7 +7799,7 @@
                 "entered_staging_at": null,
                 "grace_days": 14,
                 "status": "idle",
-                "test_result": "Passed Proxmox LXC DOCKER test (2.1.7)"
+                "test_result": "Passed Proxmox LXC DOCKER test (2.2.0)"
             },
             "test_status": "tested",
             "ui_port_variable": "SYNCTHING_WEB_PORT",
@@ -7806,8 +7807,8 @@
                 "deprecation_note": null,
                 "github_repo": "syncthing/syncthing",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
-                "latest_upstream_version": "2.1.7",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
+                "latest_upstream_version": "2.2.0",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/syncthing/syncthing/releases.atom"
             }
@@ -7939,7 +7940,7 @@
             "upstream": {
                 "github_repo": "TechnitiumSoftware/DnsServer",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "15.6.2",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/TechnitiumSoftware/DnsServer/releases.atom"
@@ -8003,7 +8004,7 @@
             "upstream": {
                 "github_repo": "teslamate-org/teslamate",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "4.5.0",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/teslamate-org/teslamate/releases.atom"
@@ -8030,7 +8031,7 @@
             "intent_questions": [],
             "last_tested": "2026-12-08T06:18:34.840091+00:00",
             "last_tested_version": "3.8.1",
-            "last_updated": "2026-09-14T10:12:37.147790+00:00",
+            "last_updated": "2026-12-08T17:32:05.951753+00:00",
             "name": "Traefik",
             "package_id": null,
             "podman_mode": "rootful",
@@ -8068,12 +8069,12 @@
             ],
             "test_status": "tested",
             "traefik_internal_port": null,
-            "ui_port_variable": "TRAEFIK_DASHBOARD_PORT",
+            "ui_port_variable": "TRAEFIK_WEB_PORT",
             "upstream": {
                 "deprecation_note": null,
                 "github_repo": "traefik/traefik",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "3.8.1",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/traefik/traefik/releases.atom"
@@ -8137,7 +8138,7 @@
                 "deprecation_note": null,
                 "github_repo": "linuxserver/docker-transmission",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "4.1.4-r0",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/linuxserver/docker-transmission/releases.atom"
@@ -8187,7 +8188,7 @@
                 "deprecation_note": "No releases for 468 days (stale/unmaintained).",
                 "github_repo": "triliumnext/notes",
                 "is_deprecated": true,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "0.95.0",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/triliumnext/notes/releases.atom"
@@ -8253,7 +8254,7 @@
                 "deprecation_note": null,
                 "github_repo": "umami-software/umami",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "3.5.1",
                 "registry_type": "ghcr",
                 "rss_feed": "https://github.com/umami-software/umami/releases.atom"
@@ -8309,7 +8310,7 @@
             "upstream": {
                 "github_repo": "NLnetLabs/unbound",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "1.26.2",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/NLnetLabs/unbound/releases.atom"
@@ -8432,7 +8433,7 @@
             "upstream": {
                 "github_repo": "unpackerr/unpackerr",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "1.1.0",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/unpackerr/unpackerr/releases.atom"
@@ -8459,7 +8460,7 @@
             "intent_questions": [],
             "last_tested": "2026-10-06T08:43:50.810555+00:00",
             "last_tested_version": "latest",
-            "last_updated": "2026-10-06T08:43:50.810570+00:00",
+            "last_updated": "2026-12-08T17:32:05.939797+00:00",
             "name": "Uptime Kuma",
             "package_id": null,
             "podman_mode": "rootful",
@@ -8487,12 +8488,12 @@
             ],
             "test_status": "tested",
             "traefik_internal_port": null,
-            "ui_port_variable": "UPTIME_KUMA_PORT",
+            "ui_port_variable": "UPTIME_KUMA_WEB_PORT",
             "upstream": {
                 "deprecation_note": null,
                 "github_repo": "louislam/uptime-kuma",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "2.5.13",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/louislam/uptime-kuma/releases.atom"
@@ -8551,7 +8552,7 @@
                 "deprecation_note": null,
                 "github_repo": "dani-garcia/vaultwarden",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "1.37.5",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/dani-garcia/vaultwarden/releases.atom"
@@ -8651,7 +8652,7 @@
                 "deprecation_note": "No releases for 366 days (stale/unmaintained).",
                 "github_repo": "wallabag/wallabag",
                 "is_deprecated": true,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "2.6.19",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/wallabag/wallabag/releases.atom"
@@ -8676,9 +8677,9 @@
             "has_ui": true,
             "image_name": "bellamy/wallos",
             "intent_questions": [],
-            "last_tested": "2026-12-06T06:20:21.197154+00:00",
-            "last_tested_version": "5.13.1",
-            "last_updated": "2026-12-06T06:20:16.553713+00:00",
+            "last_tested": "2026-12-09T06:27:48.336004+00:00",
+            "last_tested_version": "6.0.1",
+            "last_updated": "2026-12-09T06:27:43.718663+00:00",
             "name": "Wallos",
             "package_id": null,
             "podman_mode": "rootful",
@@ -8700,7 +8701,7 @@
                 "entered_staging_at": null,
                 "grace_days": 14,
                 "status": "idle",
-                "test_result": "Passed Proxmox LXC DOCKER test (5.13.1)"
+                "test_result": "Passed Proxmox LXC DOCKER test (6.0.1)"
             },
             "tags": [
                 "finance",
@@ -8715,8 +8716,8 @@
                 "deprecation_note": null,
                 "github_repo": "ellite/Wallos",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
-                "latest_upstream_version": "5.13.1",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
+                "latest_upstream_version": "6.0.1",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/ellite/Wallos/releases.atom"
             }
@@ -8832,7 +8833,7 @@
                 "deprecation_note": null,
                 "github_repo": "wg-easy/wg-easy",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "15.5.0",
                 "registry_type": "ghcr",
                 "rss_feed": "https://github.com/wg-easy/wg-easy/releases.atom"
@@ -8881,7 +8882,7 @@
             "upstream": {
                 "github_repo": "woodpecker-ci/woodpecker",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "3.21.0",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/woodpecker-ci/woodpecker/releases.atom"
@@ -8909,7 +8910,7 @@
             "has_ui": true,
             "image_name": "koenkk/zigbee2mqtt",
             "intent_questions": [],
-            "last_updated": "2026-09-03T11:16:04.819619+00:00",
+            "last_updated": "2026-12-08T17:32:05.956106+00:00",
             "name": "Zigbee2MQTT",
             "package_id": null,
             "podman_mode": "rootful",
@@ -8938,12 +8939,12 @@
             ],
             "test_status": "hardware_dependent",
             "traefik_internal_port": null,
-            "ui_port_variable": "ZIGBEE2MQTT_FRONTEND_PORT",
+            "ui_port_variable": "ZIGBEE2MQTT_WEB_PORT",
             "upstream": {
                 "deprecation_note": null,
                 "github_repo": "Koenkk/zigbee2mqtt",
                 "is_deprecated": false,
-                "last_upstream_check": "2026-12-08T06:15:01.937001+00:00",
+                "last_upstream_check": "2026-12-09T06:15:01.124359+00:00",
                 "latest_upstream_version": "2.14.4",
                 "registry_type": "dockerhub",
                 "rss_feed": "https://github.com/Koenkk/zigbee2mqtt/releases.atom"
