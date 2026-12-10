@@ -1,6 +1,6 @@
 # status: "tested"
-# last_tested_version: "6.0.1"
-# platform_notes: "Tested on Proxmox LXC: docker (6.0.1, 2026-12-09), podman (5.7.1, 2026-09-14); Proxmox VM: docker (5.7.1, 2026-09-14), podman (5.7.1, 2026-09-14)."
+# last_tested_version: "6.1.0"
+# platform_notes: "Tested on Proxmox LXC: docker (6.1.0, 2026-12-10), podman (5.7.1, 2026-09-14); Proxmox VM: docker (5.7.1, 2026-09-14), podman (5.7.1, 2026-09-14)."
 # breaking_changes: none
 services:
   wallos:
