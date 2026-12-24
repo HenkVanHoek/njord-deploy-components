@@ -1,6 +1,6 @@
 # 🏗️ NjordDeploy: LibreChat
 
-[![Curated & Verified](https://img.shields.io/badge/Curated-Verified%20on%20Proxmox%20VE-10b981.svg)](/docs/test-reports/LATEST_RUN.md)
+[![Proxmox Tested](https://img.shields.io/badge/Proxmox%20VE-Tested%20Passing-10b981.svg)](/docs/test-reports/LATEST_RUN.md)
 [![Architecture](https://img.shields.io/badge/Arch-ARM64%20%7C%20AMD64-blue.svg)]()
 [![Container Engine](https://img.shields.io/badge/Engine-Docker%20%7C%20Rootless%20Podman-orange.svg)]()
 [![Data Sovereignty](https://img.shields.io/badge/Data%20Sovereignty-100%25%20Self--Hosted-green.svg)]()
@@ -20,14 +20,14 @@
   trail without Big Tech vendor lock-in.
 - **Hardware Agnostic:** Optimized and verified across low-power ARM64 Single
   Board Computers (Raspberry Pi 5) and x86_64 hypervisors (Proxmox VE LXC & VM).
-- **Engine Freedom:** Curated and supported under standard **Docker Engine**
+- **Engine Freedom:** Tested and supported under standard **Docker Engine**
   as well as unprivileged rootless **Podman** environments.
 - **Resource Footprint:**
   - **RAM Profile:** Medium
   - **CPU Profile:** Medium
   - **Storage:** Persistent
 > **Platform Verification Notes:**
-> Tested on Proxmox LXC: docker (chat-class-c88a1f4, 2026-10-22), podman (22.04, 2026-09-14); Proxmox VM: docker (22.04, 2026-09-14), podman (22.04, 2026-09-14).
+> Tested on Proxmox LXC: docker (chat-class-c88a1f4, 2026-12-24), podman (chat-class-c88a1f4, 2026-12-24); Proxmox VM: docker (22.04, 2026-09-14), podman (22.04, 2026-09-14).
 ---
 
 ## 🚀 Quick Start (Standalone Docker Compose)
@@ -56,12 +56,14 @@ services:
       - "AZURE_OPENAI_ENDPOINT=azure_openai_endpoint"
       - "AZURE_OPENAI_API_VERSION=2023-12-01-preview"
       - "CUSTOM_ENDPOINTS=custom_endpoints"
+
     volumes:
       - "./data/librechat/data:/app/data"
       - "./data/librechat/images:/app/client/public/images"
       - "./data/librechat/uploads:/app/uploads"
       - "./data/librechat/logs:/app/logs"
       - "./data/librechat/skill:/app/skill"
+
     depends_on:
       - librechat-mongodb
     networks:
@@ -110,7 +112,9 @@ docker compose up -d
 
 ## 🔑 First-Run Onboarding Guide
 
-Open LibreChat web UI and complete the initial onboarding setup.
+Open LibreChat on port 3080 and register the first administrator account. When deployed with LiteLLM (e.g. Loes.ai Team & MCP Workspace), select the pre-configured 'Loes.ai (LiteLLM)' endpoint in the model picker (models: loes, loes-large-eu-eurollm-22b-2512).
+
+- **Upstream Setup Guide:** [https://www.librechat.ai/docs](https://www.librechat.ai/docs)
 
 ---
 ## 🔌 Ecosystem Integration with NjordDeploy
@@ -128,13 +132,13 @@ the **NjordDeploy** self-hosting ecosystem:
 
 ---
 
-## 🧪 Curated Quality & Verification Matrix
+## 🧪 Verified Quality & Proxmox Test Matrix
 
-This curated component is part of the NjordDeploy automated Proxmox VE matrix:
-- **Proxmox LXC (Docker Engine):** Curated & Verified
-- **Proxmox LXC (Rootless Podman):** Curated & Verified
-- **Proxmox QEMU VM (Docker Engine):** Curated & Verified
-- **Proxmox QEMU VM (Rootless Podman):** Curated & Verified
+This component is part of the NjordDeploy automated hypervisor test harness:
+- **Proxmox LXC (Docker Engine):** Tested & Passed
+- **Proxmox LXC (Rootless Podman):** Tested & Passed
+- **Proxmox QEMU VM (Docker Engine):** Tested & Passed
+- **Proxmox QEMU VM (Rootless Podman):** Tested & Passed
 
 View the latest multi-environment test results in the [Fleet Health Dashboard](/docs/test-reports/LATEST_RUN.md).
 

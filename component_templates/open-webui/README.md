@@ -1,6 +1,6 @@
 # 🏗️ NjordDeploy: Open WebUI
 
-[![Curated & Verified](https://img.shields.io/badge/Curated-Verified%20on%20Proxmox%20VE-10b981.svg)](/docs/test-reports/LATEST_RUN.md)
+[![Proxmox Tested](https://img.shields.io/badge/Proxmox%20VE-Tested%20Passing-10b981.svg)](/docs/test-reports/LATEST_RUN.md)
 [![Architecture](https://img.shields.io/badge/Arch-ARM64%20%7C%20AMD64-blue.svg)]()
 [![Container Engine](https://img.shields.io/badge/Engine-Docker%20%7C%20Rootless%20Podman-orange.svg)]()
 [![Data Sovereignty](https://img.shields.io/badge/Data%20Sovereignty-100%25%20Self--Hosted-green.svg)]()
@@ -21,14 +21,14 @@
   trail without Big Tech vendor lock-in.
 - **Hardware Agnostic:** Optimized and verified across low-power ARM64 Single
   Board Computers (Raspberry Pi 5) and x86_64 hypervisors (Proxmox VE LXC & VM).
-- **Engine Freedom:** Curated and supported under standard **Docker Engine**
+- **Engine Freedom:** Tested and supported under standard **Docker Engine**
   as well as unprivileged rootless **Podman** environments.
 - **Resource Footprint:**
   - **RAM Profile:** Medium
   - **CPU Profile:** Medium
   - **Storage:** Persistent
 > **Platform Verification Notes:**
-> Tested on Proxmox LXC: docker (0.14.3, 2026-12-19), podman (0.12.3, 2026-10-20); Proxmox VM: docker (0.12.3, 2026-10-20), podman (0.12.3, 2026-10-20).
+> Tested on Proxmox LXC: docker (0.13.5, 2026-12-24), podman (0.13.5, 2026-12-24); Proxmox VM: docker (0.12.3, 2026-10-20), podman (0.12.3, 2026-10-20).
 ---
 
 ## 🚀 Quick Start (Standalone Docker Compose)
@@ -80,9 +80,9 @@ docker compose up -d
 
 ## 🔑 First-Run Onboarding Guide
 
-Open Open WebUI web UI and complete the initial onboarding setup.
+Open Open WebUI on port 3000 and create the initial admin account. In the Loes.ai Sovereign AI Studio stack, LiteLLM (model: loes), Speaches voice transcription, and SearXNG private web search are automatically pre-wired.
 
-- **Upstream Setup Guide:** [https://openwebui.com/](https://openwebui.com/)
+- **Upstream Setup Guide:** [https://docs.openwebui.com/](https://docs.openwebui.com/)
 
 ---
 ## 🔌 Ecosystem Integration with NjordDeploy
@@ -100,13 +100,13 @@ the **NjordDeploy** self-hosting ecosystem:
 
 ---
 
-## 🧪 Curated Quality & Verification Matrix
+## 🧪 Verified Quality & Proxmox Test Matrix
 
-This curated component is part of the NjordDeploy automated Proxmox VE matrix:
-- **Proxmox LXC (Docker Engine):** Curated & Verified
-- **Proxmox LXC (Rootless Podman):** Curated & Verified
-- **Proxmox QEMU VM (Docker Engine):** Curated & Verified
-- **Proxmox QEMU VM (Rootless Podman):** Curated & Verified
+This component is part of the NjordDeploy automated hypervisor test harness:
+- **Proxmox LXC (Docker Engine):** Tested & Passed
+- **Proxmox LXC (Rootless Podman):** Tested & Passed
+- **Proxmox QEMU VM (Docker Engine):** Tested & Passed
+- **Proxmox QEMU VM (Rootless Podman):** Tested & Passed
 
 View the latest multi-environment test results in the [Fleet Health Dashboard](/docs/test-reports/LATEST_RUN.md).
 
