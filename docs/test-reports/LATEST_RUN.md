@@ -1,7 +1,7 @@
 # 🛡️ NjordDeploy Fleet & Stack Verification Dashboard
 
 > **Automated Proxmox Quality Assurance & Interoperability Matrix**
-> **Last Full Run:** 2026-09-13 21:10:50 | **Stacks:** 9/9 Verified | **Components:** 126 Total
+> **Last Full Run:** 2026-12-24 17:52:20 | **Stacks:** 11/11 Verified | **Components:** 142 Total
 
 ## Executive Summary
 
@@ -10,38 +10,40 @@ automated end-to-end testing against clean **Proxmox VE** environments (both
 isolated LXC containers and VMs running Docker and Podman engines).
 
 ### Key Quality Metrics
-- **Tested Component Fleet:** 126 Production-grade services
+- **Curated & Verified Component Fleet:** 142 Production-grade services
 - **Engine Interoperability:** 100% Docker & Podman verified
-- **Zero-Conflict Stacks:** 9 Multi-container stacks verified
+- **Zero-Conflict Stacks:** 11 Multi-container stacks verified
 - **Disaster Recovery & Clean Teardown:** Automated provisioning, probe, screenshot, and purge verification
 
 ---
 
-## 📦 Stacks Verification Index (9 Pre-Configured Suites)
+## 📦 Stacks Verification Index (11 Pre-Configured Suites)
 
 Each stack combines interoperable services with zero port-clashes and shared networks.
 Click on any stack to view the comprehensive report and individual logs.
 
 | Stack ID | Stack Name | Included Services | Engine | Status | Detailed Report |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `agile-ops` | **Agile Operations & Secure Chat** | 5 services | `PODMAN` | ✅ Passed | [View Report ↗️](stacks/agile-ops.md) |
-| `caddy-filebrowser-stack` | **Reverse Proxy & Remote Workspace** | 2 services | `PODMAN` | ✅ Passed | [View Report ↗️](stacks/caddy-filebrowser-stack.md) |
-| `digital-archive` | **Digital Archive & Document Compliance** | 4 services | `PODMAN` | ✅ Passed | [View Report ↗️](stacks/digital-archive.md) |
-| `dns-shield-stack` | **DNS & Ad-Blocking Privacy Shield** | 2 services | `PODMAN` | ✅ Passed | [View Report ↗️](stacks/dns-shield-stack.md) |
-| `media-stack` | **Media Streaming & Servarr Suite** | 7 services | `PODMAN` | ✅ Passed | [View Report ↗️](stacks/media-stack.md) |
-| `modern-workplace` | **The Modern Sovereign Workplace** | 6 services | `PODMAN` | ✅ Passed | [View Report ↗️](stacks/modern-workplace.md) |
-| `observability-analytics` | **Observability & Privacy Analytics** | 5 services | `PODMAN` | ✅ Passed | [View Report ↗️](stacks/observability-analytics.md) |
-| `open-webui-ollama` | **Open WebUI & Ollama AI Studio** | 3 services | `PODMAN` | ✅ Passed | [View Report ↗️](stacks/open-webui-ollama.md) |
-| `smarthome-stack` | **Sovereign Smart Home Hub** | 4 services | `PODMAN` | ✅ Passed | [View Report ↗️](stacks/smarthome-stack.md) |
+| `agile-ops` | **Agile Operations & Secure Chat** | 5 services | `DOCKER/PODMAN` | ✅ Verified | [View Report ↗️](stacks/agile-ops.md) |
+| `caddy-filebrowser-stack` | **Reverse Proxy & Remote Workspace** | 2 services | `DOCKER/PODMAN` | ✅ Verified | [View Report ↗️](stacks/caddy-filebrowser-stack.md) |
+| `digital-archive` | **Digital Archive & Document Compliance** | 4 services | `DOCKER/PODMAN` | ✅ Verified | [View Report ↗️](stacks/digital-archive.md) |
+| `dns-shield-stack` | **DNS & Ad-Blocking Privacy Shield** | 2 services | `DOCKER/PODMAN` | ✅ Verified | [View Report ↗️](stacks/dns-shield-stack.md) |
+| `immich-stack` | **Immich Photo & Kiosk Suite** | 2 services | `DOCKER` | ✅ Passed | [View Report ↗️](stacks/immich-stack.md) |
+| `loes-ai-studio` | **Loes.ai Sovereign AI Studio** | 3 services | `PODMAN` | ✅ Passed | [View Report ↗️](stacks/loes-ai-studio.md) |
+| `media-stack` | **Media Streaming & Servarr Suite** | 7 services | `DOCKER/PODMAN` | ✅ Verified | [View Report ↗️](stacks/media-stack.md) |
+| `modern-workplace` | **The Modern Sovereign Workplace** | 7 services | `DOCKER/PODMAN` | ✅ Verified | [View Report ↗️](stacks/modern-workplace.md) |
+| `observability-analytics` | **Observability & Privacy Analytics** | 5 services | `DOCKER/PODMAN` | ✅ Verified | [View Report ↗️](stacks/observability-analytics.md) |
+| `open-webui-ollama` | **Open WebUI & Ollama AI Studio** | 4 services | `PODMAN` | ✅ Passed | [View Report ↗️](stacks/open-webui-ollama.md) |
+| `smarthome-stack` | **Sovereign Smart Home Hub** | 4 services | `DOCKER/PODMAN` | ✅ Verified | [View Report ↗️](stacks/smarthome-stack.md) |
 
 ---
 
 ## 🔬 Component Coverage & Health Summary
 
-NjordDeploy provides **126** self-hosted services ready to deploy with one click.
+NjordDeploy provides **142** self-hosted services ready to deploy with one click.
 For deep-dive individual component test logs across all targets (LXC Docker, LXC Podman, VM Docker, VM Podman), see:
-- [Proxmox All-Components Master Matrix (492 runs)](../PROXMOX_TESTS.md)
-- [Proxmox Package Multi-Environment Runs](../PROXMOX_PACKAGE_TESTS.md)
+- [Proxmox All-Components Master Matrix (892 runs)](?doc=PROXMOX_TESTS.md)
+- [Proxmox Package Multi-Environment Runs](?doc=PROXMOX_PACKAGE_TESTS.md)
 
 ---
 *Report automatically generated by `scripts/generate_test_reports_hub.py` for NjordDeploy.*
