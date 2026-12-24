@@ -9,7 +9,7 @@
 > A self-hosted audiobook and podcast server for organizing, streaming, and tracking playback progress across your personal audio media library.
 
 - **Upstream Project:** [Audiobookshelf](https://www.audiobookshelf.org/)
-- **Source Repository:** [github.com/advplyr/audiobookshelf](https://github.com/advplyr/audiobookshelf)
+- **Source Repository:** [github.com/audiobookshelf/audiobookshelf](https://github.com/audiobookshelf/audiobookshelf)
 - **Container Image:** `ghcr.io/advplyr/audiobookshelf`
 
 ---
