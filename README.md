@@ -1,12 +1,12 @@
 # NjordDeploy Components Repository
 
-[![Catalog](https://img.shields.io/badge/Catalog-142%20Services-purple.svg)](CATALOG.md)
-[![Turnkey Stacks](https://img.shields.io/badge/Stacks-11%20Turnkey%20Bundles-blue.svg)](stacks/)
-[![Fleet Health](https://img.shields.io/badge/Fleet%20Health-11%2F11%20Stacks%20Passed-10b981.svg)](docs/test-reports/LATEST_RUN.md)
+[![Catalog](https://img.shields.io/badge/Catalog-143%20Services-purple.svg)](CATALOG.md)
+[![Turnkey Stacks](https://img.shields.io/badge/Stacks-14%20Turnkey%20Bundles-blue.svg)](stacks/)
+[![Fleet Health](https://img.shields.io/badge/Fleet%20Health-14%2F14%20Stacks%20Passed-10b981.svg)](docs/test-reports/LATEST_RUN.md)
 
 This repository serves as the official, automated test-verified central directory for all Docker Compose templates and metadata definitions used by the [NjordDeploy](https://github.com/HenkVanHoek/njord-deploy) platform.
 
-> 📖 **Browse the Catalog:** Explore all 140+ verified services (142 total components) with dedicated architecture guides, ports, and volume specifications in the **[Full Documentation Catalog](CATALOG.md)** or explore 11 ready-to-run **[Turnkey Stacks](stacks/)**.
+> 📖 **Browse the Catalog:** Explore all 140+ verified services (143 total components) with dedicated architecture guides, ports, and volume specifications in the **[Full Documentation Catalog](CATALOG.md)** or explore 14 ready-to-run **[Turnkey Stacks](stacks/)**.
 >
 > 🛡️ **Verified Quality & Test Reports:** View the latest Proxmox VE automated multi-environment integration test outcomes in the **[Fleet Health Dashboard](docs/test-reports/LATEST_RUN.md)**.
 
