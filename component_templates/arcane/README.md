@@ -28,7 +28,7 @@
   - **CPU Profile:** Low
   - **Storage:** Persistent
 > **Platform Verification Notes:**
-> Tested on Proxmox LXC: docker (3.5.1, 2026-12-28).
+> Tested on Proxmox LXC: docker (3.6.0, 2026-12-31).
 ---
 
 ## 🚀 Quick Start (Standalone Docker Compose)
